@@ -35,8 +35,10 @@ if(!isset($_SESSION['user'])){
 		<!-- Sidebar -->
 		<div id="sidebar-wrapper">
 			<ul class="sidebar-nav">
-				<li class="sidebar-brand">
-					<a href="<?= base_url() ?>"><span class="text-primary">Klinik Hewan</span></a>
+				<li>
+					<a href="<?= base_url() ?>">
+						<b class="text-primary"><u>Sistem Rekam Medis Hewan </u></b>
+					</a>
 				</li>
 				<li>
 					<a href="<?= base_url('dashboard'); ?>">Dashboard</a>

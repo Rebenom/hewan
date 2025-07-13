@@ -83,6 +83,12 @@ else{
 						}
 					}
 				?>
+				<div class="panel panel-dark" style="max-width: 300px; margin: 20px auto 10px; text-align: center; background-color: rgba(30,30,30,0.9); border-radius: 6px;">
+					<div class="panel-heading" style="padding: 15px 10px; font-weight: bold; font-size: 16px; color: #fff;">
+						Login Sistem Rekam Medis Hewan <br> 
+						<small style="font-weight: normal; color: #ccc;">Serulingmas Zoo</small>
+					</div>
+				</div>
 				<form action="" method="post" class="form-vertical" style="max-width: 300px; margin: auto;">
 					<div class="input-group">
 						<span class="input-group-addon"><i class="glyphicon glyphicon-user"></i></span>
