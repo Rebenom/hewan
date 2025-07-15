@@ -16,7 +16,7 @@ include_once('../_header.php');
 			<form action="proses.php" method="post">
 				<div class="form-group">
 					<label for="identitas">Nomor Identitas</label>
-					<input type="number" name="identitas" id="identitas" class="form-control" required autofocus>
+					<input type="text" name="identitas" id="identitas" class="form-control" required autofocus>
 				</div>
 				<div class="form-group">
 					<label for="nama">Nama Satwa</label>
