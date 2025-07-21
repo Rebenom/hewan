@@ -4,7 +4,7 @@ include_once('../_header.php');
 
 <div class="box">
 	<h1>Satwa</h1>
-	<a href="#menu-toggle" class="btn btn-default" id="menu-toggle">Toggle Menu</a>
+	<a href="#menu-toggle" class="btn btn-default" id="menu-toggle">Menu Lainnya</a>
 	<h4>
 		<small>Edit Data Satwa</small>
 		<div class="pull-right">
@@ -37,10 +37,10 @@ include_once('../_header.php');
 					<label for="jk">Jenis Kelamin</label>
 					<div>
 						<label class="radio-inline">
-							<input type="radio" name="jk" id="jk" value="L" required="" <?= $data['jenis_kelamin'] == "L" ? "checked" : null ?>> Laki - laki
+							<input type="radio" name="jk" id="jk" value="L" required="" <?= $data['jenis_kelamin'] == "L" ? "checked" : null ?>> Jantan
 						</label>
 						<label class="radio-inline">
-							<input type="radio" name="jk" value="P" <?= $data['jenis_kelamin'] == "P" ? "checked" : null ?>> Perempuan
+							<input type="radio" name="jk" value="P" <?= $data['jenis_kelamin'] == "P" ? "checked" : null ?>> Betina
 						</label>
 					</div>
 				</div>

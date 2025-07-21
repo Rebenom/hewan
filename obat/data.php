@@ -2,7 +2,7 @@
 
 	<div class="box">
 		<h1>Obat</h1>
-		<a href="#menu-toggle" class="btn btn-default" id="menu-toggle">Toggle Menu</a>
+		<a href="#menu-toggle" class="btn btn-default" id="menu-toggle">Menu Lainnya</a>
 		<h4>
 			<small>Data Obat</small>
 			<div class="pull-right">

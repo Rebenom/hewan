@@ -1,14 +1,13 @@
 -- phpMyAdmin SQL Dump
--- version 5.0.1
+-- version 5.2.2
 -- https://www.phpmyadmin.net/
 --
--- Host: 127.0.0.1
--- Generation Time: Jul 15, 2025 at 12:19 PM
--- Server version: 10.4.11-MariaDB
--- PHP Version: 7.4.1
+-- Host: localhost:3306
+-- Generation Time: Jul 21, 2025 at 09:20 AM
+-- Server version: 10.6.22-MariaDB-cll-lve
+-- PHP Version: 8.3.23
 
 SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
-SET AUTOCOMMIT = 0;
 START TRANSACTION;
 SET time_zone = "+00:00";
 
@@ -19,7 +18,7 @@ SET time_zone = "+00:00";
 /*!40101 SET NAMES utf8mb4 */;
 
 --
--- Database: `klinik_hewan`
+-- Database: `rekamme2_klinik_hewan`
 --
 
 -- --------------------------------------------------------
@@ -33,7 +32,7 @@ CREATE TABLE `tb_dokter` (
   `id_user` varchar(100) NOT NULL,
   `alamat` text NOT NULL,
   `no_telp` varchar(15) NOT NULL
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
 -- --------------------------------------------------------
 
@@ -45,7 +44,19 @@ CREATE TABLE `tb_obat` (
   `id_obat` varchar(50) NOT NULL,
   `nama_obat` varchar(100) NOT NULL,
   `ket_obat` text NOT NULL
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+--
+-- Dumping data for table `tb_obat`
+--
+
+INSERT INTO `tb_obat` (`id_obat`, `nama_obat`, `ket_obat`) VALUES
+('52bc79cc-62e0-4786-9f8a-39c61e73e1c7', 'alkohol', '-'),
+('757737bb-1e5f-44b1-8a46-bd73c0c51c54', 'Vit B plex', 'Vit B plex'),
+('8fc09490-aa94-466c-bba8-a5cd191ec981', 'enbatic', '-'),
+('d601abb5-94dd-4d1b-ba8d-bca2b32c8722', 'Albendazol', 'Obat Cacing'),
+('e09421b3-e2a1-40cb-ab16-8840d9d63dc7', 'iodin', '-'),
+('f6977da0-4e13-4d8b-b853-d9657549091b', 'gusanex', '-');
 
 -- --------------------------------------------------------
 
@@ -62,7 +73,7 @@ CREATE TABLE `tb_rekammedis` (
   `diagnosa` text NOT NULL,
   `tindakan` text NOT NULL,
   `gambar` varchar(255) NOT NULL
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
 -- --------------------------------------------------------
 
@@ -74,7 +85,7 @@ CREATE TABLE `tb_rm_obat` (
   `id` int(11) NOT NULL,
   `id_rm` varchar(50) NOT NULL,
   `id_obat` varchar(50) NOT NULL
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
 -- --------------------------------------------------------
 
@@ -91,7 +102,7 @@ CREATE TABLE `tb_satwa` (
   `tgl_lahir` date NOT NULL,
   `kelas` varchar(50) NOT NULL,
   `generasi` varchar(50) NOT NULL
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
 -- --------------------------------------------------------
 
@@ -105,7 +116,7 @@ CREATE TABLE `tb_user` (
   `username` varchar(50) NOT NULL,
   `password` varchar(255) NOT NULL,
   `level` enum('1','2','3') NOT NULL COMMENT '1=Administrator, 2=Petugas, 3=Dokter'
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
 --
 -- Dumping data for table `tb_user`
@@ -167,13 +178,13 @@ ALTER TABLE `tb_user`
 -- AUTO_INCREMENT for table `tb_dokter`
 --
 ALTER TABLE `tb_dokter`
-  MODIFY `id_dokter` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=96;
+  MODIFY `id_dokter` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=98;
 
 --
 -- AUTO_INCREMENT for table `tb_rm_obat`
 --
 ALTER TABLE `tb_rm_obat`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=55;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=57;
 
 --
 -- Constraints for dumped tables

@@ -6,7 +6,7 @@
 		<h1>Serulingmas Interactive Zoo</h1>
 		<hr>
 		<p>Selamat datang <mark> <?= $_SESSION['nama']; ?> </mark></p>
-		<a href="#menu-toggle" class="btn btn-default" id="menu-toggle">Toggle Menu</a>
+		<a href="#menu-toggle" class="btn btn-default" id="menu-toggle">Menu Lainnya</a>
 	</div>
 </div>
 

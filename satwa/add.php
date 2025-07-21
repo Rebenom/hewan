@@ -4,7 +4,7 @@ include_once('../_header.php');
 
 <div class="box">
 	<h1>Satwa</h1>
-	<a href="#menu-toggle" class="btn btn-default" id="menu-toggle">Toggle Menu</a>
+	<a href="#menu-toggle" class="btn btn-default" id="menu-toggle">Menu Lainnya</a>
 	<h4>
 		<small>Tambah Data satwa</small>
 		<div class="pull-right">

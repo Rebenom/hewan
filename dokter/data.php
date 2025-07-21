@@ -13,7 +13,7 @@ if($_SESSION['level'] == 3){
 
 	<div class="box">
 		<h1>Dokter</h1>
-		<a href="#menu-toggle" class="btn btn-default" id="menu-toggle">Toggle Menu</a>
+		<a href="#menu-toggle" class="btn btn-default" id="menu-toggle">Menu Lainnya</a>
 		<h4>
 			<small>Data Dokter</small>
 			<div class="pull-right">
